@@ -18,3 +18,6 @@ This is a reusable Python automation tool that cleans any CSV file by removing d
 - Fills missing text values with "Unknown"
 - Converts all text to lowercase for consistency
 - Outputs a cleaned CSV automatically
+  
+## 👩‍💻 Author
+Shruti Jadhav – Aspiring Data Analyst
